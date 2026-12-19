@@ -10,23 +10,14 @@
 
   const themeToggle = document.getElementById('theme-toggle');
   const themeMeta = document.querySelector('meta[name="theme-color"]');
-  const themeMedia = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   const storageKey = 'theme';
-
-  function readStoredTheme() {
-    try {
-      return localStorage.getItem(storageKey);
-    } catch (error) {
-      return null;
-    }
-  }
 
   function applyTheme(theme, persist) {
     root.setAttribute('data-theme', theme);
     root.style.colorScheme = theme;
 
     if (themeMeta) {
-      themeMeta.setAttribute('content', theme === 'dark' ? '#0b1210' : '#f6f3ec');
+      themeMeta.setAttribute('content', theme === 'dark' ? '#0a0a0a' : '#fafafa');
     }
 
     if (themeToggle) {
@@ -44,20 +35,12 @@
     }
   }
 
-  applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);
+  applyTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark', false);
 
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
       const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next, true);
-    });
-  }
-
-  if (themeMedia && typeof themeMedia.addEventListener === 'function') {
-    themeMedia.addEventListener('change', (event) => {
-      if (!readStoredTheme()) {
-        applyTheme(event.matches ? 'dark' : 'light', false);
-      }
     });
   }
 
@@ -152,6 +135,11 @@
     sections.forEach((section) => {
       if (section.offsetTop <= offset) current = section.id;
     });
+
+    const atBottom = y + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    if (atBottom && sections.length) {
+      current = sections[sections.length - 1].id;
+    }
 
     primaryLinks.forEach((link) => {
       const active = link.getAttribute('href') === '#' + current;
@@ -512,32 +500,6 @@
         showToast('Copy failed — email: ' + email);
       }
     });
-  }
-
-  /* ------------------------------------------------------------------------
-     Scroll reveal
-     ------------------------------------------------------------------------ */
-
-  const revealElements = Array.from(document.querySelectorAll('.reveal'));
-  const reducedMotion = window.matchMedia
-    ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    : false;
-
-  if (reducedMotion || !('IntersectionObserver' in window)) {
-    revealElements.forEach((element) => element.classList.add('is-visible'));
-  } else {
-    const revealObserver = new IntersectionObserver(
-      (entries, observer) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        });
-      },
-      { threshold: 0.08, rootMargin: '0px 0px -6% 0px' }
-    );
-
-    revealElements.forEach((element) => revealObserver.observe(element));
   }
 
   /* ------------------------------------------------------------------------
