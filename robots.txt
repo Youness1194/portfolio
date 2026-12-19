@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://youness1194.github.io/portfolio/sitemap.xml

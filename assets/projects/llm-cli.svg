@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">LLM-powered code analysis CLI</title>
+  <desc id="desc">Abstract illustration of a terminal running an LLM code analysis tool with a connected node graph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1017"/>
+      <stop offset="1" stop-color="#1d1a34"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <circle cx="1060" cy="130" r="240" fill="#8b5cf6" opacity=".09"/>
+  <circle cx="150" cy="720" r="260" fill="#6ee7b7" opacity=".06"/>
+  <g font-family="Space Grotesk, Segoe UI, sans-serif">
+    <text x="90" y="220" fill="#f3f0ff" font-size="58" font-weight="700" letter-spacing="-2">Code, with a</text>
+    <text x="90" y="282" fill="#f3f0ff" font-size="58" font-weight="700" letter-spacing="-2">second pair</text>
+    <text x="90" y="344" fill="#f3f0ff" font-size="58" font-weight="700" letter-spacing="-2">of eyes.</text>
+    <text x="94" y="390" fill="#a89bc9" font-size="19" font-family="JetBrains Mono, monospace" letter-spacing="3">LLM CODE ANALYSIS CLI</text>
+    <text x="94" y="446" fill="#cfc8e6" font-size="24">A command-line tool that</text>
+    <text x="94" y="480" fill="#cfc8e6" font-size="24">reads a codebase and</text>
+    <text x="94" y="514" fill="#cfc8e6" font-size="24">suggests refactorings.</text>
+  </g>
+  <g font-family="JetBrains Mono, monospace" font-size="17">
+    <rect x="94" y="556" width="100" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13"/>
+    <text x="122" y="586" fill="#e9e4ff">Go</text>
+    <rect x="210" y="556" width="126" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13"/>
+    <text x="238" y="586" fill="#e9e4ff">LLM</text>
+    <rect x="352" y="556" width="126" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13"/>
+    <text x="380" y="586" fill="#e9e4ff">API</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="540" y="108" width="570" height="470" rx="26" fill="#0a0f15" stroke="#ffffff" stroke-opacity=".12"/>
+    <rect x="540" y="108" width="570" height="60" rx="26" fill="#141b24"/>
+    <circle cx="576" cy="138" r="6" fill="#ff8a76"/>
+    <circle cx="598" cy="138" r="6" fill="#fbbf24"/>
+    <circle cx="620" cy="138" r="6" fill="#6ee7b7"/>
+    <text x="656" y="144" fill="#8e9aaa" font-family="JetBrains Mono, monospace" font-size="15">youness@dev — analyze</text>
+    <g font-family="JetBrains Mono, monospace" font-size="19">
+      <text x="574" y="218" fill="#6ee7b7">$</text>
+      <text x="602" y="218" fill="#e9e4ff">analyze ./project</text>
+      <text x="574" y="270" fill="#8e9aaa">→</text>
+      <text x="602" y="270" fill="#a89bc9">reading structure and context</text>
+      <text x="574" y="322" fill="#fbbf24">!</text>
+      <text x="602" y="322" fill="#e9e4ff">maintainability</text>
+      <text x="602" y="350" fill="#8e9aaa" font-size="15">duplicated service logic</text>
+      <text x="574" y="402" fill="#fbbf24">!</text>
+      <text x="602" y="402" fill="#e9e4ff">architecture</text>
+      <text x="602" y="430" fill="#8e9aaa" font-size="15">coupling between modules</text>
+      <text x="574" y="482" fill="#6ee7b7">+</text>
+      <text x="602" y="482" fill="#e9e4ff">refactor suggestion</text>
+      <text x="602" y="510" fill="#8e9aaa" font-size="15">extract a focused service</text>
+      <text x="574" y="552" fill="#6ee7b7">✓</text>
+      <text x="602" y="552" fill="#e9e4ff">report ready</text>
+    </g>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="760" y="610" width="350" height="126" rx="20" fill="#131827" stroke="#ffffff" stroke-opacity=".1"/>
+    <text x="786" y="644" fill="#8e9aaa" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="2">CONTEXT GRAPH</text>
+    <g stroke="#8b5cf6" stroke-opacity=".5" stroke-width="2">
+      <path d="M822 682l52-24M874 658l54 22M928 680l58-26M986 654l44 20"/>
+    </g>
+    <g fill="#1d1a34" stroke="url(#violet)" stroke-width="2">
+      <circle cx="822" cy="682" r="14"/>
+      <circle cx="874" cy="658" r="14"/>
+      <circle cx="928" cy="680" r="14"/>
+      <circle cx="986" cy="654" r="14"/>
+      <circle cx="1030" cy="674" r="14"/>
+    </g>
+    <circle cx="874" cy="658" r="4" fill="#c4b5fd"/>
+    <circle cx="986" cy="654" r="4" fill="#6ee7b7"/>
+    <text x="786" y="720" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12">MAINTAINABILITY · QUALITY · ARCHITECTURE</text>
+  </g>
+</svg>

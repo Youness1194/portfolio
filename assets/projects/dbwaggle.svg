@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">dbwaggle social commerce platform</title>
+  <desc id="desc">Abstract illustration of a mobile social commerce app with product cards and an order confirmation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f1a"/>
+      <stop offset="1" stop-color="#174437"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8faf9"/>
+      <stop offset="1" stop-color="#dfe9e4"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9a76"/>
+      <stop offset="1" stop-color="#e85d75"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7b7"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <circle cx="1040" cy="120" r="220" fill="#6ee7b7" opacity=".08"/>
+  <circle cx="160" cy="700" r="260" fill="#ff9a76" opacity=".08"/>
+  <g font-family="Space Grotesk, Segoe UI, sans-serif">
+    <text x="90" y="260" fill="#eafff7" font-size="76" font-weight="700" letter-spacing="-3">dbwaggle</text>
+    <text x="94" y="316" fill="#9fc8b8" font-size="22" font-family="JetBrains Mono, monospace" letter-spacing="4">SOCIAL COMMERCE</text>
+    <text x="94" y="392" fill="#d9f5e9" font-size="30">Products. Orders. Sellers.</text>
+    <text x="94" y="434" fill="#8fb3a5" font-size="24">One connected platform.</text>
+  </g>
+  <g font-family="JetBrains Mono, monospace" font-size="18">
+    <rect x="94" y="500" width="150" height="48" rx="24" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="122" y="530" fill="#d9f5e9">Flutter</text>
+    <rect x="260" y="500" width="110" height="48" rx="24" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="288" y="530" fill="#d9f5e9">GetX</text>
+    <rect x="386" y="500" width="150" height="48" rx="24" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="414" y="530" fill="#d9f5e9">REST APIs</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="680" y="112" width="330" height="610" rx="48" fill="#06120e" stroke="#ffffff" stroke-opacity=".15" stroke-width="2"/>
+    <rect x="694" y="126" width="302" height="582" rx="38" fill="url(#phone)"/>
+    <rect x="796" y="140" width="98" height="18" rx="9" fill="#06120e" opacity=".85"/>
+    <text x="722" y="196" fill="#0b1f1a" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">dbwaggle</text>
+    <circle cx="954" cy="188" r="16" fill="#0f5c4d"/>
+    <path d="M948 188h12M954 182v12" stroke="#eafff7" stroke-width="2" stroke-linecap="round"/>
+    <rect x="722" y="220" width="246" height="190" rx="22" fill="#ffffff"/>
+    <rect x="722" y="220" width="246" height="104" rx="22" fill="url(#coral)"/>
+    <rect x="722" y="300" width="246" height="24" fill="url(#coral)"/>
+    <circle cx="845" cy="272" r="34" fill="#ffffff" fill-opacity=".28"/>
+    <path d="M832 272h26M845 259v26" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    <text x="742" y="360" fill="#0b1f1a" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="600">Everyday carry</text>
+    <text x="742" y="388" fill="#5d6a63" font-family="JetBrains Mono, monospace" font-size="15">MAD 249.00</text>
+    <rect x="722" y="430" width="118" height="116" rx="18" fill="#ffffff"/>
+    <rect x="722" y="430" width="118" height="64" rx="18" fill="url(#mint)"/>
+    <rect x="722" y="476" width="118" height="18" fill="url(#mint)"/>
+    <text x="738" y="516" fill="#0b1f1a" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Desk lamp</text>
+    <text x="738" y="536" fill="#5d6a63" font-family="JetBrains Mono, monospace" font-size="12">MAD 129</text>
+    <rect x="850" y="430" width="118" height="116" rx="18" fill="#ffffff"/>
+    <rect x="850" y="430" width="118" height="64" rx="18" fill="#c7b7ff"/>
+    <rect x="850" y="476" width="118" height="18" fill="#c7b7ff"/>
+    <text x="866" y="516" fill="#0b1f1a" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Notebook</text>
+    <text x="866" y="536" fill="#5d6a63" font-family="JetBrains Mono, monospace" font-size="12">MAD 45</text>
+    <rect x="722" y="580" width="246" height="64" rx="22" fill="#0b1f1a"/>
+    <circle cx="770" cy="612" r="10" fill="#6ee7b7"/>
+    <rect x="804" y="606" width="30" height="12" rx="6" fill="#ffffff" fill-opacity=".35"/>
+    <rect x="850" y="606" width="30" height="12" rx="6" fill="#ffffff" fill-opacity=".35"/>
+    <rect x="896" y="606" width="30" height="12" rx="6" fill="#ffffff" fill-opacity=".35"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="560" y="590" width="260" height="92" rx="20" fill="#ffffff"/>
+    <circle cx="602" cy="636" r="22" fill="#d9f5e9"/>
+    <path d="M592 636l7 7 13-14" fill="none" stroke="#0f5c4d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="638" y="630" fill="#0b1f1a" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="600">Order confirmed</text>
+    <text x="638" y="654" fill="#5d6a63" font-family="JetBrains Mono, monospace" font-size="12">seller dashboard updated</text>
+  </g>
+</svg>

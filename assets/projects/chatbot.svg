@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Intelligent educational chatbot</title>
+  <desc id="desc">Abstract illustration of an educational chatbot conversation with semantic network nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1024"/>
+      <stop offset="1" stop-color="#23214f"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9a8d4"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#000" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <circle cx="1040" cy="130" r="240" fill="#60a5fa" opacity=".08"/>
+  <circle cx="140" cy="710" r="260" fill="#f472b6" opacity=".06"/>
+  <g font-family="Space Grotesk, Segoe UI, sans-serif">
+    <text x="90" y="220" fill="#f3f4ff" font-size="56" font-weight="700" letter-spacing="-2">Learning,</text>
+    <text x="90" y="282" fill="#f3f4ff" font-size="56" font-weight="700" letter-spacing="-2">through</text>
+    <text x="90" y="344" fill="#f3f4ff" font-size="56" font-weight="700" letter-spacing="-2">conversation.</text>
+    <text x="94" y="390" fill="#9ea7d8" font-size="19" font-family="JetBrains Mono, monospace" letter-spacing="3">EDUCATIONAL CHATBOT</text>
+    <text x="94" y="446" fill="#c9cdf0" font-size="24">Semantic processing for</text>
+    <text x="94" y="480" fill="#c9cdf0" font-size="24">context-aware educational</text>
+    <text x="94" y="514" fill="#c9cdf0" font-size="24">interactions.</text>
+  </g>
+  <g font-family="JetBrains Mono, monospace" font-size="14">
+    <rect x="94" y="556" width="100" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13"/>
+    <text x="114" y="586" fill="#dfe3ff">Python</text>
+    <rect x="210" y="556" width="112" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13"/>
+    <text x="230" y="586" fill="#dfe3ff">Django</text>
+    <rect x="338" y="556" width="210" height="48" rx="24" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13"/>
+    <text x="358" y="586" fill="#dfe3ff">Sentence Transformers</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="580" y="112" width="530" height="574" rx="28" fill="#12162e" stroke="#ffffff" stroke-opacity=".1"/>
+    <rect x="580" y="112" width="530" height="64" rx="28" fill="#181d3a"/>
+    <circle cx="616" cy="144" r="6" fill="#ff8a76"/>
+    <circle cx="638" cy="144" r="6" fill="#fbbf24"/>
+    <circle cx="660" cy="144" r="6" fill="#6ee7b7"/>
+    <text x="696" y="150" fill="#9ea7d8" font-family="JetBrains Mono, monospace" font-size="15">tutor / conversation</text>
+    <circle cx="1030" cy="144" r="8" fill="#6ee7b7"/>
+    <text x="1046" y="149" fill="#9ea7d8" font-family="JetBrains Mono, monospace" font-size="12">online</text>
+    <g font-family="Space Grotesk, Segoe UI, sans-serif">
+      <rect x="616" y="210" width="336" height="92" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+      <text x="640" y="244" fill="#dfe3ff" font-size="18">How does photosynthesis</text>
+      <text x="640" y="270" fill="#dfe3ff" font-size="18">actually work?</text>
+      <rect x="736" y="326" width="342" height="150" rx="20" fill="url(#blue)" fill-opacity=".13" stroke="#93c5fd" stroke-opacity=".25"/>
+      <text x="760" y="362" fill="#bfdbfe" font-size="17">Let's break it down.</text>
+      <text x="760" y="390" fill="#dbeafe" font-size="16" font-family="JetBrains Mono, monospace">Plants capture light energy</text>
+      <text x="760" y="414" fill="#dbeafe" font-size="16" font-family="JetBrains Mono, monospace">and turn it into chemical</text>
+      <text x="760" y="438" fill="#dbeafe" font-size="16" font-family="JetBrains Mono, monospace">energy. Want an example?</text>
+      <rect x="616" y="500" width="262" height="72" rx="18" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".08"/>
+      <text x="640" y="530" fill="#9ea7d8" font-family="JetBrains Mono, monospace" font-size="12">SEMANTIC MATCH</text>
+      <text x="640" y="554" fill="#dfe3ff" font-size="17">Context-aware response</text>
+      <rect x="894" y="500" width="184" height="72" rx="18" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".08"/>
+      <text x="918" y="530" fill="#9ea7d8" font-family="JetBrains Mono, monospace" font-size="12">NEXT STEP</text>
+      <text x="918" y="554" fill="#dfe3ff" font-size="17">Quiz me</text>
+    </g>
+    <g font-family="JetBrains Mono, monospace">
+      <text x="616" y="620" fill="#7f87b5" font-size="12" letter-spacing="2">SEMANTIC NODES</text>
+      <g stroke="#60a5fa" stroke-opacity=".45" stroke-width="2">
+        <path d="M642 650l48-18M690 632l44 24M734 656l52-16M786 640l44 20"/>
+      </g>
+      <g fill="#181d3a" stroke="url(#blue)" stroke-width="2">
+        <circle cx="642" cy="650" r="11"/>
+        <circle cx="690" cy="632" r="11"/>
+        <circle cx="734" cy="656" r="11"/>
+        <circle cx="786" cy="640" r="11"/>
+        <circle cx="830" cy="660" r="11"/>
+      </g>
+      <circle cx="690" cy="632" r="3.5" fill="#93c5fd"/>
+      <circle cx="786" cy="640" r="3.5" fill="#f9a8d4"/>
+      <rect x="876" y="626" width="194" height="52" rx="16" fill="url(#pink)" fill-opacity=".12" stroke="#f9a8d4" stroke-opacity=".3"/>
+      <text x="898" y="657" fill="#fbcfe8" font-size="13">context-aware</text>
+    </g>
+  </g>
+</svg>
